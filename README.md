@@ -4,7 +4,7 @@
 Focusing on systems programming, embedded and software engineering.
 
 ---
-**I'm currently working on:** TUI for displaying rating info of chess players from FIDE in C
+**I'm currently working on:** TUI for displaying rating info of chess players from FIDE
 
 **I'm currently learning:** Memory management, Algorithms, System programming and Embedded Linux
 
