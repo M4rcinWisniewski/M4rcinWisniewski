@@ -1,10 +1,10 @@
 # Marcin Wiśniewski
 
-### 🎓 3rd Year Computer Science Student
+### 🎓 3rd Year Computer Science Student at SUT
 Focusing on systems programming, embedded and software engineering.
 
 ---
-**I'm currently working on:** TUI for displaying rating info of chess players from FIDE
+**I'm currently working on:** Deepening my C/C++ and Rust understanding  
 
 **I'm currently learning:** Memory management, Algorithms, System programming and Embedded Linux
 
