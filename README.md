@@ -40,7 +40,14 @@ Focusing on systems programming, embedded and software engineering.
 
 `C`
 
+
+**💻 [SmartScanner](https://https://github.com/M4rcinWisniewski/SmartScanner)** — Terminal-based sensitive data scanner written in modern C++ with FTXUI
 <p align="center">
+
+`C++`
+
+
+
   <img width="400" alt="Paul Morphy's Mate in 2" src="./paul_morphy_puzzle.gif.gif" />
 </p>
 
