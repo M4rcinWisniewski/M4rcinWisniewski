@@ -41,7 +41,7 @@ Focusing on systems programming, embedded and software engineering.
 `C`
 
 
-**💻 [SmartScanner](https://https://github.com/M4rcinWisniewski/SmartScanner)** — Terminal-based sensitive data scanner written in modern C++ with FTXUI
+**💻 [SmartScanner](https://github.com/M4rcinWisniewski/SmartScanner)** — Terminal-based sensitive data scanner written in modern C++ with FTXUI
 
 
 `C++`
